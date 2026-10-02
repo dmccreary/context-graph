@@ -1,0 +1,74 @@
+{
+  "title": "Attribute-Based Access Control in Context Graphs",
+  "creator": "Dan McCreary",
+  "subject": "Context graph security and access control",
+  "description": "Change the subject, resource, action, and environment attributes of a graph query one at a time and analyze which checks turn the decision into PERMIT, REDACT, or DENY.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "abac-context-graph",
+  "library": "vis-network",
+  "bloomLevel": "Analyze (L4)",
+  "bloomVerb": "analyze",
+  "completion_status": "implemented",
+  "chapter_number": 22,
+  "chapter_title": "Chapter 22: Security, Privacy, and Vector Search",
+  "chapter_dir": "22-security-vector-search",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Information Security",
+    "topic": "Attribute-based access control for context graphs",
+    "learningObjectives": [
+      "Analyze how ABAC evaluates subject, resource, action, and environment attributes to make fine-grained access control decisions in a context graph."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Decision traces and why they are sensitive (Chapter 11)",
+      "The graph security model and row-level security in graphs (earlier in Chapter 22)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 670
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Scenario-based what-if analysis with a visible rule trace",
+    "interactionPattern": "Scenario presets plus four attribute selectors that drive a live policy evaluation and decision-flow diagram",
+    "keyQuestions": [
+      "Which attribute group caused this decision, and which attributes does the failed check compare?",
+      "When should a restricted node be redacted, and when should it be hidden entirely?",
+      "What can ABAC express that role membership alone cannot?"
+    ],
+    "commonMisconceptions": [
+      "A high enough clearance is sufficient to see any trace.",
+      "An AI agent has the same access as the person who launched it, or more.",
+      "Access is decided once at login and stays valid for the session."
+    ],
+    "assessmentOpportunities": [
+      "Given a scenario, identify the failed check and the attributes it compares.",
+      "Explain when a policy should return a redacted placeholder and when it should return no result.",
+      "Explain why an AI agent's access is bounded by the user who launched it, and why it may be narrower still."
+    ],
+    "notes": "The policy evaluated in the sim is illustrative: the department, clearance, contractor-window, and AI-agent rules are the three example rules in Chapter 22; the write rule and trusted-network rule were added so that the action and environment attributes affect the decision."
+  },
+  "chapter": "22-security-vector-search"
+}

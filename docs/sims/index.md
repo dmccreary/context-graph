@@ -320,4 +320,95 @@ Plotly, Venn.js).
     Six-phase circular lifecycle (Design → Deploy → Monitor → Audit →
     Govern → Red Team) around the context graph. **Chapter 18 · vis-network**
 
+-   __[Three Startup Strategies](startup-strategy-comparison/index.md)__
+
+    ![Three Startup Strategies](startup-strategy-comparison/startup-strategy-comparison.png)
+
+    Compare Full System Replacement, Module Replacement, and New System
+    Creation on sales cycle, risk, defensibility, and best market condition. **Chapter 19 · vis-network**
+
+-   __[Beachhead Selection Framework](beachhead-selection-framework/index.md)__
+
+    ![Beachhead Selection Framework](beachhead-selection-framework/beachhead-selection-framework.png)
+
+    Score a candidate workflow 1–3 on the exception-heavy, high-headcount,
+    and glue-function signals and get a strong / viable / look-elsewhere verdict. **Chapter 19 · vis-network**
+
+-   __[Go-To-Market Motion Architecture](gtm-motion-architecture/index.md)__
+
+    ![Go-To-Market Motion Architecture](gtm-motion-architecture/gtm-motion-architecture.png)
+
+    Step through the proof-first sale, champion-driven expansion, and
+    integration partnership motions, with a planning question for each. **Chapter 19 · vis-network**
+
+-   __[Context Graph Startup Characteristics](context-graph-startup-characteristics/index.md)__
+
+    ![Context Graph Startup Characteristics](context-graph-startup-characteristics/context-graph-startup-characteristics.png)
+
+    Five reinforcing characteristics leading to a defensible market position;
+    explore the links, then rebuild the model from memory. **Chapter 19 · vis-network**
+
+-   __[Change Management Phases](change-management-phases/index.md)__
+
+    ![Change Management Phases](change-management-phases/change-management-phases.png)
+
+    Four phases (Explain Why → Demonstrate → Early Adopters → Broadcast),
+    each with what you do and the condition it produces. **Chapter 20 · vis-network**
+
+-   __[Organizational Memory Architecture](organizational-memory-architecture/index.md)__
+
+    ![Organizational Memory Architecture](organizational-memory-architecture/organizational-memory-architecture.png)
+
+    Knowledge before and after a context graph; remove an expert from both
+    worlds and compare what each side loses. **Chapter 20 · vis-network**
+
+-   __[Adoption Roadmap Timeline](adoption-roadmap-timeline/index.md)__
+
+    ![Adoption Roadmap Timeline](adoption-roadmap-timeline/adoption-roadmap-timeline.png)
+
+    Five adoption phases from preparation to center of excellence, with a
+    go/no-go gate between phases. **Chapter 20 · vis-network**
+
+-   __[Data Mesh for Context Graphs](data-mesh-context-graph/index.md)__
+
+    ![Data Mesh for Context Graphs](data-mesh-context-graph/data-mesh-context-graph.png)
+
+    Three ownership lenses (domain teams, platform team, governance) and a
+    broken data contract: who detects it, who fixes it, what keeps flowing. **Chapter 21 · vis-network**
+
+-   __[Multi-Model Integration Architecture](multi-model-integration-architecture/index.md)__
+
+    ![Multi-Model Integration Architecture](multi-model-integration-architecture/multi-model-integration-architecture.png)
+
+    Graph, document, time-series, and vector stores around one query layer;
+    route eight questions to the store that should answer each. **Chapter 21 · vis-network**
+
+-   __[Change Data Feed Pipeline](change-data-feed-pipeline/index.md)__
+
+    ![Change Data Feed Pipeline](change-data-feed-pipeline/change-data-feed-pipeline.png)
+
+    Build the pipeline from transaction log to graph upsert by placing seven
+    components, then trace a valid write and a rejected event. **Chapter 21 · vis-network**
+
+-   __[Attribute-Based Access Control](abac-context-graph/index.md)__
+
+    ![Attribute-Based Access Control in Context Graphs](abac-context-graph/abac-context-graph.png)
+
+    Change subject, resource, action, and environment attributes and see which
+    checks turn the decision into PERMIT, REDACT, or DENY. **Chapter 22 · vis-network**
+
+-   __[Vector Search Architecture](vector-search-architecture/index.md)__
+
+    ![Vector Search Architecture for Context Graphs](vector-search-architecture/vector-search-architecture.png)
+
+    Two-stage retrieval: ANN candidates, then full-precision re-ranking. Sliders
+    for collection size and candidate count drive the index choice and memory. **Chapter 22 · vis-network**
+
+-   __[Context Graph ROI Model](context-graph-roi-model/index.md)__
+
+    ![Context Graph ROI Model](context-graph-roi-model/context-graph-roi-model.png)
+
+    Three cost and four benefit dimensions with editable, illustrative inputs;
+    stress the case with a conservative estimate and a double-counting check. **Chapter 22 · vis-network**
+
 </div>

@@ -1,0 +1,73 @@
+{
+  "title": "Change Management Phases",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Step through four change management phases for a context graph rollout (explain why, demonstrate, early adopters, broadcast) and plan each phase for a workflow of your own.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "change-management-phases",
+  "library": "vis-network",
+  "bloomLevel": "Apply (L3)",
+  "bloomVerb": "apply",
+  "completion_status": "implemented",
+  "chapter_number": 20,
+  "chapter_title": "Chapter 20: Organizational Adoption and Governance",
+  "chapter_dir": "20-organizational-adoption",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Organizational Change Management",
+    "topic": "Change management for context graph adoption",
+    "learningObjectives": [
+      "Apply the four change management principles to a context graph deployment plan for a specific organizational workflow."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "First workflow selection (earlier in Chapter 20)",
+      "Decision traces and precedent retrieval (Chapter 11)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 610
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Step-through sequence with planning prompts",
+    "interactionPattern": "Previous/Next walkthrough with focus-and-dim highlighting",
+    "keyQuestions": [
+      "Why does explaining the problem come before training on the tool?",
+      "What makes a live demonstration on real organizational data persuasive?",
+      "How does adding friction to the old workflow change adoption?"
+    ],
+    "commonMisconceptions": [
+      "Adoption follows automatically from technical correctness.",
+      "The first task of a rollout is to persuade the skeptics.",
+      "Change management means feature training."
+    ],
+    "assessmentOpportunities": [
+      "Write a four-phase change management plan for a given workflow that names a concrete action and an expected outcome for each phase.",
+      "Explain the difference between creating pull and creating push.",
+      "Explain why early adoption should target likely adopters rather than skeptics."
+    ]
+  },
+  "chapter": "20-organizational-adoption"
+}

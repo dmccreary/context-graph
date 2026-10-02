@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Organizational Memory Architecture</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Organizational Memory — Before and After a Context Graph</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-people"></span>People</div>
+            <div class="legend-item"><span class="swatch sw-informal"></span>Informal store</div>
+            <div class="legend-item"><span class="swatch sw-loss"></span>Knowledge loss</div>
+            <div class="legend-item"><span class="swatch sw-graph"></span>Context graph</div>
+            <div class="legend-item"><span class="swatch sw-struct"></span>Structured memory</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <button class="btn warn" id="depart-btn">Expert Departs</button>
+            <span class="step" id="state-label"></span>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="organizational-memory-architecture.js"></script>
+</body>
+</html>

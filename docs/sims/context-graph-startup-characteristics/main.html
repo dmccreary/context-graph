@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Context Graph Startup Characteristics</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">The Context Graph Startup — How Five Characteristics Reinforce Each Other</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-trait"></span>Characteristic</div>
+            <div class="legend-item"><span class="swatch sw-engine"></span>Accumulation engine</div>
+            <div class="legend-item"><span class="swatch sw-outcome"></span>Outcome</div>
+        </div>
+        <div class="stage">
+            <div class="net-wrap"><div id="network"></div></div>
+            <div class="side">
+                <div class="detail-panel" id="dp">
+                    <div class="dt" id="dt"></div>
+                    <div class="db" id="db"></div>
+                </div>
+                <button class="btn" id="build-btn">Build It Yourself</button>
+                <button class="btn secondary" id="reset-btn">Reset View</button>
+            </div>
+        </div>
+    </main>
+    <script src="context-graph-startup-characteristics.js"></script>
+</body>
+</html>

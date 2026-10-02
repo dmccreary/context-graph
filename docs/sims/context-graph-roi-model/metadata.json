@@ -1,0 +1,75 @@
+{
+  "title": "Context Graph ROI Model",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Build an ROI model for a context graph investment from three cost dimensions and four benefit dimensions using your own numbers, then test it against a conservative estimate and a double-counting error.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "context-graph-roi-model",
+  "library": "vis-network",
+  "bloomLevel": "Evaluate (L5)",
+  "bloomVerb": "justify",
+  "completion_status": "implemented",
+  "chapter_number": 22,
+  "chapter_title": "Chapter 22: Security, Privacy, and Vector Search",
+  "chapter_dir": "22-security-vector-search",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Business Strategy",
+    "topic": "Return on investment model for a context graph deployment",
+    "learningObjectives": [
+      "Justify a context graph investment by constructing a complete ROI model that accounts for infrastructure, implementation, and operational costs against decision speed, quality, onboarding, and compliance benefits."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "duration": "15-20 minutes",
+    "prerequisites": [
+      "Beachhead workflow selection (Chapter 19)",
+      "ROI measurement and success criteria for a pilot (Chapter 20)",
+      "The cost and benefit dimensions of the ROI model (earlier in Chapter 22)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 660
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Model construction with the learner's own inputs, followed by stress testing",
+    "interactionPattern": "Clickable ROI tree; each node opens editable inputs; live roll-up to total costs, total benefits, ROI, and break-even year",
+    "keyQuestions": [
+      "Which benefit in your model is measured, and which is estimated?",
+      "At what share of the expected benefit does the investment stop paying for itself?",
+      "Which two benefits in your model could be the same savings counted twice?"
+    ],
+    "commonMisconceptions": [
+      "An ROI model should present the expected (mean) benefit.",
+      "Operational cost is negligible once the system is built.",
+      "Counting the same time savings under two benefit headings strengthens the case."
+    ],
+    "assessmentOpportunities": [
+      "Build a complete model with all three cost dimensions and all four benefit dimensions for a named workflow.",
+      "Explain why a conservative estimate is more persuasive to a skeptical stakeholder than the expected value.",
+      "Identify a pair of benefits in your own model that risk double counting, and state which one you would keep and why."
+    ],
+    "notes": "The starting dollar figures are illustrative inputs invented for this MicroSim, not data or findings; the sim states this on screen. The decision speed, onboarding speed, and compliance cost formulas are from Chapter 22. The decision quality formula (rework avoided) is this MicroSim's assumption, because the chapter gives proxy metrics but no formula. 'Benefit counted' is a stand-in for the chapter's advice to present the 20th-percentile benefit."
+  },
+  "chapter": "22-security-vector-search"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Context Graph Startup Characteristics",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Explore, then rebuild from memory, the network of reinforcing links among the five defining characteristics of a context graph startup and the defensible market position they produce.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "context-graph-startup-characteristics",
+  "library": "vis-network",
+  "bloomLevel": "Create (L6)",
+  "bloomVerb": "construct",
+  "completion_status": "implemented",
+  "chapter_number": 19,
+  "chapter_title": "Chapter 19: Market Strategy and Startup Approaches",
+  "chapter_dir": "19-market-strategy",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Business Strategy",
+    "topic": "The context graph startup archetype",
+    "learningObjectives": [
+      "Construct a mental model of how the five defining characteristics of a context graph startup interact and reinforce each other."
+    ],
+    "bloomsTaxonomy": "Create",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Decision traces and the write path (Chapters 11 and 15)",
+      "The competitive analysis earlier in Chapter 19"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 570
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Explore-then-reconstruct: retrieval practice on a causal model",
+    "interactionPattern": "Network explorer plus a link-by-link model builder with feedback",
+    "keyQuestions": [
+      "Which characteristic has to come first, and why?",
+      "Why can an incumbent copy features but not an accumulated decision trace corpus?",
+      "How does compliance turn from a cost into a competitive advantage?"
+    ],
+    "commonMisconceptions": [
+      "The five characteristics are an independent checklist rather than a reinforcing system.",
+      "Read-path performance matters more than the write path.",
+      "Domain depth is a marketing claim rather than something embedded in schema, retrieval logic, and prompts."
+    ],
+    "assessmentOpportunities": [
+      "Redraw the six-node model on paper with all seven labeled links without looking at the MicroSim.",
+      "Explain why accumulation appears on two different paths to a defensible position.",
+      "Given a description of an AI startup, decide which of the five characteristics it lacks and predict which link breaks as a result."
+    ]
+  },
+  "chapter": "19-market-strategy"
+}

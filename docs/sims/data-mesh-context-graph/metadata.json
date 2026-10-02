@@ -1,0 +1,73 @@
+{
+  "title": "Data Mesh for Context Graphs",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise data engineering",
+  "description": "Analyze who owns what in a data mesh for context graphs (domain teams, the central platform team, and federated governance), then break one data contract and see who detects it, who fixes it, and what keeps flowing.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "data-mesh-context-graph",
+  "library": "vis-network",
+  "bloomLevel": "Analyze (L4)",
+  "bloomVerb": "analyze",
+  "completion_status": "implemented",
+  "chapter_number": 21,
+  "chapter_title": "Chapter 21: Data Engineering and Infrastructure",
+  "chapter_dir": "21-data-engineering",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Data Engineering",
+    "topic": "Data mesh architecture, data products, and data contracts",
+    "learningObjectives": [
+      "Analyze how a data mesh architecture distributes ownership of context graph data sources while maintaining central platform governance."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Graph ETL pipelines (Chapter 4)",
+      "The Center of Excellence and governance roles (Chapter 20)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Responsibility lenses with a what-if failure scenario",
+    "interactionPattern": "Focus-and-dim ownership lenses plus a scenario toggle with a predict-then-observe prompt",
+    "keyQuestions": [
+      "Which party owns the quality and freshness of a domain's decision data?",
+      "What does the central platform team standardize, and what does federated governance standardize?",
+      "Where is a broken schema caught, and who is responsible for repairing it?"
+    ],
+    "commonMisconceptions": [
+      "A data mesh means every team does whatever it wants with its data.",
+      "Federated governance owns the data products it sets rules for.",
+      "The central platform team is responsible for fixing a domain's broken pipeline."
+    ],
+    "assessmentOpportunities": [
+      "Distinguish what the central platform team standardizes from what federated governance standardizes.",
+      "Explain why a data contract failure in one domain does not interrupt ingestion from the other domains.",
+      "Describe when a centralized data team with strong domain partnerships is more practical than a full data mesh."
+    ]
+  },
+  "chapter": "21-data-engineering"
+}

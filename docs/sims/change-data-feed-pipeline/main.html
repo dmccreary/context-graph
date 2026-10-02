@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Change Data Feed Pipeline</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Change Data Feed — From a Database Write to a Graph Update</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-source"></span>Source</div>
+            <div class="legend-item"><span class="swatch sw-log"></span>Transaction log</div>
+            <div class="legend-item"><span class="swatch sw-step"></span>Processing step</div>
+            <div class="legend-item"><span class="swatch sw-stream"></span>Event stream</div>
+            <div class="legend-item"><span class="swatch sw-dlq"></span>Dead letter queue</div>
+            <div class="legend-item"><span class="swatch sw-obs"></span>Observability</div>
+            <div class="legend-item"><span class="swatch sw-graph"></span>Context graph</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <button class="btn" id="build-btn">Build It Yourself</button>
+            <button class="btn trace" id="valid-btn">Trace Valid Write</button>
+            <button class="btn trace" id="invalid-btn">Trace Invalid Event</button>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="change-data-feed-pipeline.js"></script>
+</body>
+</html>

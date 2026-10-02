@@ -64,6 +64,8 @@ A **Data Contract** is the formal agreement between the data product producer an
 
 Data contracts are typically implemented as code — a schema definition in a schema registry plus a set of automated quality checks that run against each data product batch or stream before it is accepted by the central platform.
 
+<iframe src="../../sims/data-mesh-context-graph/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Data Mesh for Context Graphs</summary>
 
@@ -72,7 +74,7 @@ Data contracts are typically implemented as code — a schema definition in a sc
 - Type: vis-network diagram
 - sim-id: data-mesh-context-graph
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Analysis
 - Bloom Verb: analyze
 - Learning Objective: Analyze how a data mesh architecture distributes ownership of context graph data sources while maintaining central platform governance
@@ -232,6 +234,8 @@ Integrating the document store with the context graph requires a consistent enti
 
 A time-series database can answer "what was the value of metric X at time T?" efficiently — it is specifically optimized for this query pattern. The context graph holds the decision trace and its temporal metadata; the time-series database holds the metric history that provides quantitative context for decisions. Integration between the two systems allows the context graph's retrieval layer to enrich decision traces with the quantitative context that was present at decision time.
 
+<iframe src="../../sims/multi-model-integration-architecture/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Multi-Model Integration Architecture</summary>
 
@@ -240,7 +244,7 @@ A time-series database can answer "what was the value of metric X at time T?" ef
 - Type: vis-network diagram
 - sim-id: multi-model-integration-architecture
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Analysis
 - Bloom Verb: differentiate
 - Learning Objective: Differentiate the roles of graph, document, time-series, and vector storage in a complete context graph infrastructure stack
@@ -346,6 +350,8 @@ Three properties make change data feeds particularly valuable for context graph 
 
 **Order preservation.** Transaction logs preserve the exact order in which changes occurred. Change data feed events arrive at the context graph ingestion layer in the same order that the source system processed them, which is essential for correct reconstruction of decision histories.
 
+<iframe src="../../sims/change-data-feed-pipeline/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Change Data Feed Pipeline</summary>
 
@@ -354,7 +360,7 @@ Three properties make change data feeds particularly valuable for context graph 
 - Type: vis-network diagram
 - sim-id: change-data-feed-pipeline
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Application
 - Bloom Verb: construct
 - Learning Objective: Construct a change data feed pipeline that connects source system transaction logs to context graph ingestion in real time

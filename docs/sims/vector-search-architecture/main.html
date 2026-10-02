@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Vector Search Architecture for Context Graphs</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Vector Search for Context Graphs — Two-Stage Retrieval</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-query"></span>Query</div>
+            <div class="legend-item"><span class="swatch sw-step"></span>Processing step</div>
+            <div class="legend-item"><span class="swatch sw-data"></span>Intermediate data</div>
+            <div class="legend-item"><span class="swatch sw-graph"></span>Graph path</div>
+            <div class="legend-item"><span class="swatch sw-store"></span>Vector store</div>
+            <div class="legend-item"><span class="swatch sw-result"></span>Result</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <div class="ctl">
+                <label for="s-n">Collection size: <span class="val" id="v-n"></span></label>
+                <input type="range" id="s-n" min="0" max="6" step="1" value="3">
+            </div>
+            <div class="ctl">
+                <label for="s-k">Candidates fetched in stage 1: <span class="val" id="v-k"></span></label>
+                <input type="range" id="s-k" min="20" max="500" step="20" value="100">
+            </div>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="vector-search-architecture.js"></script>
+</body>
+</html>

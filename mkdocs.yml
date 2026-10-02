@@ -183,6 +183,19 @@ nav:
       - Incident Response Graph: sims/incident-response-graph/index.md
       - Audit Trail Architecture: sims/audit-trail-architecture/index.md
       - Compliance Lifecycle: sims/compliance-lifecycle/index.md
+      - Three Startup Strategies: sims/startup-strategy-comparison/index.md
+      - Beachhead Selection Framework: sims/beachhead-selection-framework/index.md
+      - Go-To-Market Motion Architecture: sims/gtm-motion-architecture/index.md
+      - Context Graph Startup Characteristics: sims/context-graph-startup-characteristics/index.md
+      - Change Management Phases: sims/change-management-phases/index.md
+      - Organizational Memory Architecture: sims/organizational-memory-architecture/index.md
+      - Adoption Roadmap Timeline: sims/adoption-roadmap-timeline/index.md
+      - Data Mesh for Context Graphs: sims/data-mesh-context-graph/index.md
+      - Multi-Model Integration Architecture: sims/multi-model-integration-architecture/index.md
+      - Change Data Feed Pipeline: sims/change-data-feed-pipeline/index.md
+      - Attribute-Based Access Control: sims/abac-context-graph/index.md
+      - Vector Search Architecture: sims/vector-search-architecture/index.md
+      - Context Graph ROI Model: sims/context-graph-roi-model/index.md
 
   - Feature Checklist: feature-checklist.md
   - FAQ: faq.md

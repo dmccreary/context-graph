@@ -1,0 +1,74 @@
+{
+  "title": "Change Data Feed Pipeline",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise data engineering",
+  "description": "Construct a change data feed pipeline by placing seven components between a source system and the context graph database, then trace a valid write and an event that fails validation.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "change-data-feed-pipeline",
+  "library": "vis-network",
+  "bloomLevel": "Apply (L3)",
+  "bloomVerb": "construct",
+  "completion_status": "implemented",
+  "chapter_number": 21,
+  "chapter_title": "Chapter 21: Data Engineering and Infrastructure",
+  "chapter_dir": "21-data-engineering",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Data Engineering",
+    "topic": "Change data feeds and change data capture for context graph freshness",
+    "learningObjectives": [
+      "Construct a change data feed pipeline that connects source system transaction logs to context graph ingestion in real time."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Graph ETL pipelines (Chapter 4)",
+      "Ingestion pipeline architecture: real-time and batch paths (Chapter 15)",
+      "Data contracts and event streaming platforms (earlier in Chapter 21)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Worked example first, then construction with corrective hints",
+    "interactionPattern": "Pipeline builder (place a named component in the correct slot) plus two path traces",
+    "keyQuestions": [
+      "What does a change data feed read, and why is that more complete than polling?",
+      "Which component decides whether an event may reach the graph?",
+      "Where does an invalid event go, and how does the team find out?"
+    ],
+    "commonMisconceptions": [
+      "The source application must be modified to publish events.",
+      "Change data capture works by running queries against production tables.",
+      "An event that fails validation should be dropped or loaded anyway."
+    ],
+    "assessmentOpportunities": [
+      "Place all seven components correctly and explain the role of each in one sentence.",
+      "Explain why reading the transaction log is more complete than polling a table and has less impact on the source system than querying it.",
+      "Describe what happens to an event that fails schema validation and why that is better than loading it."
+    ]
+  },
+  "chapter": "21-data-engineering"
+}

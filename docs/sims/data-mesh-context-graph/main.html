@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Data Mesh for Context Graphs</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Data Mesh for Context Graphs — Who Owns What?</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-team"></span>Domain team</div>
+            <div class="legend-item"><span class="swatch sw-product"></span>Data product</div>
+            <div class="legend-item"><span class="swatch sw-contract"></span>Data contract</div>
+            <div class="legend-item"><span class="swatch sw-platform"></span>Central platform</div>
+            <div class="legend-item"><span class="swatch sw-gov"></span>Federated governance</div>
+            <div class="legend-item"><span class="swatch sw-consumer"></span>Consumers</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <button class="btn lens" id="lens-domain">Domain Teams</button>
+            <button class="btn lens" id="lens-platform">Platform Team</button>
+            <button class="btn lens" id="lens-gov">Governance</button>
+            <button class="btn warn" id="breach-btn">Break Sales Contract</button>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="data-mesh-context-graph.js"></script>
+</body>
+</html>

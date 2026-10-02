@@ -1,0 +1,73 @@
+{
+  "title": "Organizational Memory Architecture",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Compare how an organization holds its knowledge before and after a context graph, then remove an expert from both worlds and analyze what each side loses.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "organizational-memory-architecture",
+  "library": "vis-network",
+  "bloomLevel": "Analyze (L4)",
+  "bloomVerb": "analyze",
+  "completion_status": "implemented",
+  "chapter_number": 20,
+  "chapter_title": "Chapter 20: Organizational Adoption and Governance",
+  "chapter_dir": "20-organizational-adoption",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Knowledge Management",
+    "topic": "Organizational memory and knowledge transfer",
+    "learningObjectives": [
+      "Analyze how context graphs convert distributed organizational memory into structured institutional knowledge accessible across personnel changes."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Decision traces and precedent chains (Chapter 11)",
+      "Agent and organizational memory concepts (Chapter 16)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Before/after contrast with a what-if scenario",
+    "interactionPattern": "Comparison network with a scenario toggle and predict-then-observe prompt",
+    "keyQuestions": [
+      "Where does an organization's knowledge actually live today?",
+      "What exactly is lost when an expert leaves, and what is merely hard to find?",
+      "Which practices keep a context graph from going stale?"
+    ],
+    "commonMisconceptions": [
+      "If it is in email or chat, it is preserved.",
+      "A context graph replaces experts rather than capturing their decisions as they make them.",
+      "Organizational memory only matters when someone leaves."
+    ],
+    "assessmentOpportunities": [
+      "Explain the difference between knowledge transfer and knowledge reconstruction using the two zones of the diagram.",
+      "Identify which kind of knowledge is least likely to be documented and why exit interviews should focus on it.",
+      "Describe what a regular trace audit does to a trace whose policy has been superseded."
+    ]
+  },
+  "chapter": "20-organizational-adoption"
+}

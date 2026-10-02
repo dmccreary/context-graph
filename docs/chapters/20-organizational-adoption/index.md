@@ -52,6 +52,8 @@ Effective change management for context graph deployments rests on four principl
 
 **Principle 4: Make the old workflow slightly harder.** This is a counterintuitive but effective lever. If the old workflow for finding a precedent decision is to search email and Slack, and the new workflow is to query the context graph, the adoption rate increases significantly if you also make the email and Slack search slightly less convenient — for example, by archiving old channels or applying stricter retention policies. Friction reduction in the new workflow combined with friction increase in the old workflow creates a clear directional incentive.
 
+<iframe src="../../sims/change-management-phases/main.html" width="100%" height="612px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Change Management Phases</summary>
 
@@ -60,7 +62,7 @@ Effective change management for context graph deployments rests on four principl
 - Type: vis-network diagram
 - sim-id: change-management-phases
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Application
 - Bloom Verb: apply
 - Learning Objective: Apply the four change management principles to a context graph deployment plan for a specific organizational workflow
@@ -277,6 +279,8 @@ Effective knowledge transfer in a context graph context requires three practices
 
 **Regular trace audits.** Periodically reviewing the decision traces in a workflow to identify gaps, inconsistencies, and outdated policies prevents the context graph from becoming stale. Traces that cite policies which have since been superseded should be marked as historical — still valuable as a record of what was decided, but flagged to indicate that the policy basis has changed.
 
+<iframe src="../../sims/organizational-memory-architecture/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Organizational Memory Architecture</summary>
 
@@ -285,7 +289,7 @@ Effective knowledge transfer in a context graph context requires three practices
 - Type: vis-network diagram
 - sim-id: organizational-memory-architecture
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Analysis
 - Bloom Verb: analyze
 - Learning Objective: Analyze how context graphs convert distributed organizational memory into structured institutional knowledge accessible across personnel changes
@@ -439,6 +443,8 @@ Effective executive sponsors for context graph deployments:
 
 Without executive sponsorship that includes these specific behaviors, even technically successful pilots tend to stall at the expansion phase. The middle of the organization — department heads, senior managers — are risk-averse about committing to new workflows until they see a senior leader model the commitment.
 
+<iframe src="../../sims/adoption-roadmap-timeline/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Adoption Roadmap Timeline</summary>
 
@@ -447,7 +453,7 @@ Without executive sponsorship that includes these specific behaviors, even techn
 - Type: vis-network diagram
 - sim-id: adoption-roadmap-timeline
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Application
 - Bloom Verb: plan
 - Learning Objective: Plan a phased adoption roadmap that sequences preparation, pilot, rollout, expansion, and center of excellence formation

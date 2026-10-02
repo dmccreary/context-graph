@@ -64,6 +64,8 @@ The challenge is that greenfield workflows are often greenfield precisely becaus
 
 The **New System Creation Strategy** is most appropriate for workflows characterized by what we call exception-heavy patterns and high-headcount signals (discussed in detail below). When a workflow requires so many human exceptions that automating the "normal" path produces only marginal value, a context graph that specifically excels at exception management is a differentiated solution rather than a commodity feature.
 
+<iframe src="../../sims/startup-strategy-comparison/main.html" width="100%" height="652px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Three Startup Strategies Comparison</summary>
 
@@ -72,7 +74,7 @@ The **New System Creation Strategy** is most appropriate for workflows character
 - Type: vis-network diagram
 - sim-id: startup-strategy-comparison
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Analysis
 - Bloom Verb: compare
 - Learning Objective: Compare the three startup strategies along risk, sales cycle, and defensibility dimensions
@@ -183,6 +185,8 @@ Starting with a glue function also tends to produce rapid organizational buy-in.
 
 Beware of one risk: glue functions are sometimes performed by people who derive organizational power from being the only one who knows how to do them. Systematizing the glue function threatens that power. You may encounter resistance that looks like technical skepticism but is actually organizational anxiety. The mitigation is to involve the glue-function expert in designing the context graph — make them the architect of the system rather than the person displaced by it.
 
+<iframe src="../../sims/beachhead-selection-framework/main.html" width="100%" height="602px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Beachhead Selection Framework</summary>
 
@@ -191,7 +195,7 @@ Beware of one risk: glue functions are sometimes performed by people who derive 
 - Type: vis-network diagram
 - sim-id: beachhead-selection-framework
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Evaluation
 - Bloom Verb: evaluate
 - Learning Objective: Evaluate candidate workflows on the exception-heavy, high-headcount, and glue-function dimensions to select an optimal beachhead
@@ -321,6 +325,8 @@ Integration partnerships — with ETL vendors, iPaaS platforms, or the API ecosy
 
 The strategic risk is dependency: if the iPaaS vendor builds a competing capability, your integration partnerships may become your competitors. The mitigation is to ensure your proprietary value is in the graph layer and the AI layer, not in the integration connectors. If the connector logic is all you have, you are an integration vendor, not a context graph vendor.
 
+<iframe src="../../sims/gtm-motion-architecture/main.html" width="100%" height="642px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Go-To-Market Motion Architecture</summary>
 
@@ -329,7 +335,7 @@ The strategic risk is dependency: if the iPaaS vendor builds a competing capabil
 - Type: vis-network diagram
 - sim-id: gtm-motion-architecture
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Application
 - Bloom Verb: apply
 - Learning Objective: Apply the three go-to-market motions (proof-first, champion-driven, integration partnership) to a specific market entry plan
@@ -437,6 +443,8 @@ Context graph startups share several characteristics that distinguish them from 
 
 If these characteristics describe the company you are building or evaluating, the strategic question is not whether context graphs are a good idea — the technical case has been made throughout this book. The question is which beachhead workflow, which startup strategy, and which go-to-market motion gives you the fastest path to the first irreplaceable deployment.
 
+<iframe src="../../sims/context-graph-startup-characteristics/main.html" width="100%" height="572px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Context Graph Startup Characteristics</summary>
 
@@ -445,7 +453,7 @@ If these characteristics describe the company you are building or evaluating, th
 - Type: vis-network diagram
 - sim-id: context-graph-startup-characteristics
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Synthesis
 - Bloom Verb: construct
 - Learning Objective: Construct a mental model of how the five defining characteristics of a context graph startup interact and reinforce each other

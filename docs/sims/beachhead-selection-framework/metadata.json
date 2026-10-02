@@ -1,0 +1,73 @@
+{
+  "title": "Beachhead Selection Framework",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Score a candidate workflow from 1 to 3 on the exception-heavy, high-headcount, and glue-function signals and see whether it is a strong beachhead, a viable one, or a place to stop looking.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "beachhead-selection-framework",
+  "library": "vis-network",
+  "bloomLevel": "Evaluate (L5)",
+  "bloomVerb": "evaluate",
+  "completion_status": "implemented",
+  "chapter_number": 19,
+  "chapter_title": "Chapter 19: Market Strategy and Startup Approaches",
+  "chapter_dir": "19-market-strategy",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Business Strategy",
+    "topic": "Beachhead workflow selection",
+    "learningObjectives": [
+      "Evaluate candidate workflows on the exception-heavy, high-headcount, and glue-function dimensions to select an optimal beachhead."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Decision traces and precedent retrieval (Chapter 11)",
+      "The three startup strategies from earlier in Chapter 19"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 600
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Criteria-based evaluation with immediate feedback",
+    "interactionPattern": "Rubric scoring tool: three sliders feeding a computed verdict",
+    "keyQuestions": [
+      "What evidence shows that a workflow is exception-heavy?",
+      "Why does headcount speed up the accumulation of decision traces?",
+      "When does a high total still deserve a closer look?"
+    ],
+    "commonMisconceptions": [
+      "A beachhead is a market segment such as \"finance\" rather than one specific repeating workflow.",
+      "The workflow with the highest long-term value is automatically the best first deployment.",
+      "A high total is enough even when it comes from a single strong signal."
+    ],
+    "assessmentOpportunities": [
+      "Score an unfamiliar workflow description and justify each of the three scores with evidence from the description.",
+      "Explain why an exception-heavy workflow gives a context graph a structural advantage over an incumbent system.",
+      "Identify the organizational risk that comes with targeting a glue function and state the mitigation."
+    ]
+  },
+  "chapter": "19-market-strategy"
+}

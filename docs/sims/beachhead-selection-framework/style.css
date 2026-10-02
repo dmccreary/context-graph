@@ -1,0 +1,53 @@
+/* Beachhead Selection Framework
+   Layout: title, vis-network canvas on the left, scoring controls and verdict on the right. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: Arial, Helvetica, sans-serif; background: white; color: #212121; overflow: hidden; }
+
+.container { display: flex; flex-direction: column; width: 100%; height: 100vh; min-height: 480px; }
+
+.title { flex: 0 0 auto; text-align: center; font-size: 16px; font-weight: bold; color: #1a237e; padding: 8px 12px 6px; }
+
+.stage { flex: 1 1 auto; display: flex; gap: 10px; min-height: 0; padding: 0 10px 10px; }
+.net-wrap { position: relative; flex: 1 1 auto; min-width: 0; min-height: 0; border: 1px solid #dfe3ee; border-radius: 6px; background: #fafbff; }
+#network { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+
+.side { flex: 0 0 270px; display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+
+.field label { display: block; font-size: 12px; font-weight: bold; color: #1a237e; margin-bottom: 3px; }
+.field select { width: 100%; font-size: 13px; padding: 6px; border: 1px solid #9fa8da; border-radius: 4px; background: white; color: #212121; }
+
+.sliders { display: flex; flex-direction: column; gap: 6px; background: white; border: 1px solid #cfd8dc; border-radius: 6px; padding: 8px 10px; }
+.slider-row label { display: flex; justify-content: space-between; font-size: 13px; font-weight: bold; color: #1a237e; }
+.slider-row .val { color: #37474f; font-weight: normal; }
+.slider-row input[type=range] { width: 100%; margin: 3px 0 0; accent-color: #3949ab; }
+.slider-row .hint { font-size: 12px; color: #546e7a; line-height: 1.3; }
+
+.detail-panel { flex: 1 1 auto; min-height: 0; overflow-y: auto; background: white; border: 1px solid #cfd8dc; border-radius: 6px; padding: 8px 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+.dt { font-weight: bold; color: #1a237e; font-size: 13px; margin-bottom: 5px; border-bottom: 1px solid #e0e0e0; padding-bottom: 4px; }
+.db { font-size: 13px; color: #37474f; line-height: 1.4; }
+.db strong { color: #1a237e; }
+.db .strong { color: #2e7d32; font-weight: bold; }
+.db .viable { color: #8a6d00; font-weight: bold; }
+.db .weak   { color: #c62828; font-weight: bold; }
+
+.btn { flex: 0 0 auto; background: #3949ab; color: white; border: none; border-radius: 4px; padding: 8px; font-size: 13px; font-weight: bold; cursor: pointer; }
+.btn:hover { background: #283593; }
+
+/* vis-network navigation buttons: one compact row along the bottom edge
+   so the pan/zoom controls never sit on top of the diagram. */
+.container .vis-network div.vis-navigation div.vis-button.vis-left  { left: 12px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-up    { left: 48px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-down  { left: 84px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-right { left: 120px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomIn      { right: 12px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomOut     { right: 48px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomExtends { right: 84px; bottom: 6px; }
+
+@media (max-width: 560px) {
+    .title { font-size: 14px; }
+    .stage { flex-direction: column; }
+    .side { flex: 0 0 auto; }
+    .slider-row .hint { display: none; }
+    .detail-panel { flex: 0 0 90px; }
+}

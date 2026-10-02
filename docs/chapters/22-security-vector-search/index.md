@@ -64,6 +64,8 @@ These rules cannot be expressed as simple role memberships. They require an eval
 
 The attribute evaluation is the performance-critical path in ABAC-protected context graphs: every graph traversal step requires an attribute evaluation to determine whether the traversal is permitted. Caching evaluated attribute results (invalidated when the user's attributes or the node's classification changes) is essential for maintaining query performance under ABAC.
 
+<iframe src="../../sims/abac-context-graph/main.html" width="100%" height="672px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Attribute-Based Access Control in Context Graphs</summary>
 
@@ -72,7 +74,7 @@ The attribute evaluation is the performance-critical path in ABAC-protected cont
 - Type: vis-network diagram
 - sim-id: abac-context-graph
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Analysis
 - Bloom Verb: analyze
 - Learning Objective: Analyze how ABAC evaluates subject, resource, action, and environment attributes to make fine-grained access control decisions in a context graph
@@ -233,6 +235,8 @@ For context graph deployments, the choice of ANN algorithm depends on collection
 
 The table summarizes algorithm choices based on the tradeoffs explained above â€” it reinforces the concepts rather than introducing them.
 
+<iframe src="../../sims/vector-search-architecture/main.html" width="100%" height="662px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Vector Search Architecture for Context Graphs</summary>
 
@@ -241,7 +245,7 @@ The table summarizes algorithm choices based on the tradeoffs explained above â€
 - Type: vis-network diagram
 - sim-id: vector-search-architecture
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Application
 - Bloom Verb: apply
 - Learning Objective: Apply the two-stage retrieval pattern (ANN candidate retrieval + full-precision re-ranking) to a context graph query pipeline
@@ -364,6 +368,8 @@ A complete ROI model combines these dimensions into a time-series projection tha
     <img src="../../img/mascot/warning.png" class="mascot-admonition-img" alt="Nexus warning">
     The most common ROI model footgun is double-counting: counting the same time savings as both decision speed improvement and compliance cost reduction, or attributing to the context graph benefits that were simultaneously produced by other investments (a CRM upgrade, a new hire, a process change). An ROI model with double-counted benefits will fail scrutiny when a skeptical stakeholder asks to walk through the calculation methodology. Each benefit dimension should map to a distinct, separately measurable metric. If two metrics move together because they are causally related, pick the one that is most directly attributable to the context graph and exclude the other.
 
+<iframe src="../../sims/context-graph-roi-model/main.html" width="100%" height="662px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>#### Diagram: Context Graph ROI Model</summary>
 
@@ -372,7 +378,7 @@ A complete ROI model combines these dimensions into a time-series projection tha
 - Type: vis-network diagram
 - sim-id: context-graph-roi-model
 - Library: vis-network
-- Status: not started
+- Status: implemented
 - Bloom Level: Evaluation
 - Bloom Verb: justify
 - Learning Objective: Justify a context graph investment by constructing a complete ROI model that accounts for infrastructure, implementation, and operational costs against decision speed, quality, onboarding, and compliance benefits

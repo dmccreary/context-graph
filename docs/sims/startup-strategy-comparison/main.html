@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Three Startup Strategies Comparison</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Three Startup Strategies — Advantages, Risks, and Best Conditions</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-strategy"></span>Strategy</div>
+            <div class="legend-item"><span class="swatch sw-advantage"></span>Advantage</div>
+            <div class="legend-item"><span class="swatch sw-risk"></span>Risk</div>
+            <div class="legend-item"><span class="swatch sw-condition"></span>Best condition</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <label for="dim-select">Compare all three on:</label>
+            <select id="dim-select">
+                <option value="">Choose a dimension…</option>
+                <option value="cycle">Sales cycle</option>
+                <option value="risk">Risk profile</option>
+                <option value="moat">Defensibility</option>
+                <option value="best">Best market condition</option>
+            </select>
+            <span class="spacer"></span>
+            <button class="btn" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt">Strategy details</div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="startup-strategy-comparison.js"></script>
+</body>
+</html>

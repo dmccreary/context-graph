@@ -1,0 +1,73 @@
+{
+  "title": "Go-To-Market Motion Architecture",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Step through the three go-to-market motions for a context graph startup (proof-first sales, champion-driven expansion, integration partnership) and plan each one for your own market entry.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "gtm-motion-architecture",
+  "library": "vis-network",
+  "bloomLevel": "Apply (L3)",
+  "bloomVerb": "apply",
+  "completion_status": "implemented",
+  "chapter_number": 19,
+  "chapter_title": "Chapter 19: Market Strategy and Startup Approaches",
+  "chapter_dir": "19-market-strategy",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Business Strategy",
+    "topic": "Go-to-market strategy for context graph startups",
+    "learningObjectives": [
+      "Apply the three go-to-market motions (proof-first, champion-driven, integration partnership) to a specific market entry plan."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Beachhead workflow selection (earlier in Chapter 19)",
+      "Decision traces and why they accumulate value (Chapter 11)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Step-through worked sequence with planning prompts",
+    "interactionPattern": "Previous/Next walkthrough with focus-and-dim highlighting",
+    "keyQuestions": [
+      "Why must a context graph sale start with a proof of concept?",
+      "What makes an internal champion effective, and how can the product help them?",
+      "Where should a context graph startup keep its proprietary value?"
+    ],
+    "commonMisconceptions": [
+      "Go-to-market strategy is a single fixed approach rather than motions that evolve over time.",
+      "An enthusiastic user is the same as a sponsor with budget authority.",
+      "Owning more connectors is what makes a context graph company defensible."
+    ],
+    "assessmentOpportunities": [
+      "Write proof-of-concept success criteria for a given workflow that are scoped to one workflow, measurable, and achievable in 60-90 days.",
+      "Explain why champion-driven expansion is more efficient than cold outbound sales.",
+      "Describe the dependency risk of integration partnerships and how to keep it from turning the startup into an integration vendor."
+    ]
+  },
+  "chapter": "19-market-strategy"
+}

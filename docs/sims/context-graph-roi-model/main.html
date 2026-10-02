@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Context Graph ROI Model</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Context Graph ROI Model — Build the Case, Then Stress It</div>
+        <div class="notice">Every dollar figure here is an <strong>illustrative input</strong>, not a finding. Click a node and replace its numbers with your own.</div>
+        <div class="stage">
+            <div class="net-wrap"><div id="network"></div></div>
+            <div class="side">
+                <div class="editor">
+                    <div class="dt" id="ed-title"></div>
+                    <div class="what" id="ed-what"></div>
+                    <div class="fields" id="ed-fields"></div>
+                    <label class="check" id="ed-check-row"><input type="checkbox" id="dbl"> Also count audit-prep savings as decision speed (double counting)</label>
+                    <div class="formula" id="ed-formula"></div>
+                </div>
+                <div class="results">
+                    <div class="dt" id="res-title"></div>
+                    <div class="db" id="res-body"></div>
+                </div>
+                <div class="buttons">
+                    <button class="btn" id="example-btn">Load Example</button>
+                    <button class="btn secondary" id="clear-btn">Clear Inputs</button>
+                    <button class="btn secondary" id="reset-btn">Reset View</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="context-graph-roi-model.js"></script>
+</body>
+</html>

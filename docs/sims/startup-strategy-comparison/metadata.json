@@ -1,0 +1,73 @@
+{
+  "title": "Three Startup Strategies Comparison",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Compare Full System Replacement, Module Replacement, and New System Creation on sales cycle, risk, defensibility, and the market condition each one fits.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "startup-strategy-comparison",
+  "library": "vis-network",
+  "bloomLevel": "Analyze (L4)",
+  "bloomVerb": "compare",
+  "completion_status": "implemented",
+  "chapter_number": 19,
+  "chapter_title": "Chapter 19: Market Strategy and Startup Approaches",
+  "chapter_dir": "19-market-strategy",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Business Strategy",
+    "topic": "Market entry strategies for context graph startups",
+    "learningObjectives": [
+      "Compare the three startup strategies along risk, sales cycle, and defensibility dimensions."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "The context graph concept and decision traces (Chapters 9 and 11)",
+      "Why incumbent systems struggle to add decision traces (Chapter 12)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 650
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Side-by-side comparison with focus-and-dim exploration",
+    "interactionPattern": "Network explorer with a dimension-comparison selector",
+    "keyQuestions": [
+      "Which strategy reaches a first deployment fastest, and why?",
+      "What turns a module replacement from a temporary window into a defensible position?",
+      "When is replacing the whole incumbent system the right call?"
+    ],
+    "commonMisconceptions": [
+      "The strategy with the largest revenue upside is always the best choice.",
+      "A fast, low-risk sale is automatically a defensible business.",
+      "Greenfield workflows are easy because there is no competitor."
+    ],
+    "assessmentOpportunities": [
+      "Explain why Module Replacement \"creates a window, not a moat\" and what a startup must do during that window.",
+      "Given a short market description, choose a strategy and justify it using at least two of the three dimensions.",
+      "State the one narrow condition under which Full System Replacement makes strategic sense."
+    ]
+  },
+  "chapter": "19-market-strategy"
+}

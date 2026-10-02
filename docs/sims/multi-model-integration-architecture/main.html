@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Multi-Model Integration Architecture</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Multi-Model Integration — Four Stores, Four Jobs</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-hub"></span>Query layer</div>
+            <div class="legend-item"><span class="swatch sw-graph"></span>Graph</div>
+            <div class="legend-item"><span class="swatch sw-doc"></span>Document</div>
+            <div class="legend-item"><span class="swatch sw-ts"></span>Time-series</div>
+            <div class="legend-item"><span class="swatch sw-vec"></span>Vector</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <button class="btn" id="quiz-btn">Start Quiz</button>
+            <span class="step" id="quiz-label"></span>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="multi-model-integration-architecture.js"></script>
+</body>
+</html>

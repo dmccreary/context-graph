@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Beachhead Selection Framework</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Beachhead Selection — Score a Candidate Workflow</div>
+        <div class="stage">
+            <div class="net-wrap"><div id="network"></div></div>
+            <div class="side">
+                <div class="field">
+                    <label for="preset">Example workflow</label>
+                    <select id="preset">
+                        <option value="custom">Your own candidate</option>
+                        <option value="revenue">Revenue exception review</option>
+                        <option value="vendor">Vendor approval</option>
+                        <option value="invoice">Standard invoice approval</option>
+                    </select>
+                </div>
+                <div class="sliders">
+                    <div class="slider-row">
+                        <label for="s-ex">Exception-heavy <span class="val" id="v-ex"></span></label>
+                        <input type="range" id="s-ex" min="1" max="3" step="1" value="2">
+                        <div class="hint">Edge cases daily? An informal "weird cases" knowledge base?</div>
+                    </div>
+                    <div class="slider-row">
+                        <label for="s-hc">High-headcount <span class="val" id="v-hc"></span></label>
+                        <input type="range" id="s-hc" min="1" max="3" step="1" value="2">
+                        <div class="hint">Many people making the same kind of decision?</div>
+                    </div>
+                    <div class="slider-row">
+                        <label for="s-gl">Glue function <span class="val" id="v-gl"></span></label>
+                        <input type="range" id="s-gl" min="1" max="3" step="1" value="2">
+                        <div class="hint">A person manually integrating data across systems?</div>
+                    </div>
+                </div>
+                <div class="detail-panel" id="dp">
+                    <div class="dt" id="dt">Verdict</div>
+                    <div class="db" id="db"></div>
+                </div>
+                <button class="btn" id="reset-btn">Reset View</button>
+            </div>
+        </div>
+    </main>
+    <script src="beachhead-selection-framework.js"></script>
+</body>
+</html>

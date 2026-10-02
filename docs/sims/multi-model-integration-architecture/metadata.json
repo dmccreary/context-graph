@@ -1,0 +1,74 @@
+{
+  "title": "Multi-Model Integration Architecture",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise data engineering",
+  "description": "Differentiate the jobs of the graph database, document store, time-series database, and vector index in a context graph stack, then route eight questions to the store that should answer each one.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "multi-model-integration-architecture",
+  "library": "vis-network",
+  "bloomLevel": "Analyze (L4)",
+  "bloomVerb": "differentiate",
+  "completion_status": "implemented",
+  "chapter_number": 21,
+  "chapter_title": "Chapter 21: Data Engineering and Infrastructure",
+  "chapter_dir": "21-data-engineering",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Data Engineering",
+    "topic": "Multi-model database integration: graph, document, time-series, and vector storage",
+    "learningObjectives": [
+      "Differentiate the roles of graph, document, time-series, and vector storage in a complete context graph infrastructure stack."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Labeled property graphs and traversal queries (Chapter 1)",
+      "Decision traces (Chapter 11)",
+      "Hybrid retrieval: graph traversal plus vector similarity (Chapter 14)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Explore, then classify with explanatory feedback",
+    "interactionPattern": "Hub-and-spoke explorer with focus-and-dim, plus an eight-question routing quiz answered by clicking a store",
+    "keyQuestions": [
+      "What query pattern is each storage model optimized for?",
+      "Which identifier links a result from each store back to a decision trace in the graph?",
+      "Why can no single one of these stores serve all four query patterns well?"
+    ],
+    "commonMisconceptions": [
+      "A graph database should store the full text of every referenced document.",
+      "A vector index can replace graph traversal.",
+      "Using four stores means keeping four unrelated copies of the same data."
+    ],
+    "assessmentOpportunities": [
+      "Explain why full document content is kept outside the graph database, giving both reasons from the chapter.",
+      "Given a new question, name the store that answers it and the identifier that links the result back to a decision trace.",
+      "Explain why a vector index complements a graph database instead of replacing it."
+    ]
+  },
+  "chapter": "21-data-engineering"
+}

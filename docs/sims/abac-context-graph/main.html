@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Attribute-Based Access Control in Context Graphs</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">ABAC in a Context Graph — Change an Attribute, Watch the Decision</div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <label class="inline" for="scenario">Scenario</label>
+            <select id="scenario">
+                <option value="routine">1. Routine read by a Finance analyst</option>
+                <option value="clearance">2. Analyst opens a Restricted trace</option>
+                <option value="contractor">3. Contractor asks for an old trace</option>
+                <option value="agent">4. AI agent traverses into Legal</option>
+                <option value="network">5. Analyst on an untrusted network</option>
+                <option value="custom">Your own combination</option>
+            </select>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="attrs">
+            <div class="field">
+                <label for="a-subject">Subject</label>
+                <select id="a-subject"></select>
+            </div>
+            <div class="field">
+                <label for="a-resource">Resource</label>
+                <select id="a-resource"></select>
+            </div>
+            <div class="field">
+                <label for="a-action">Action</label>
+                <select id="a-action"></select>
+            </div>
+            <div class="field">
+                <label for="a-env">Environment</label>
+                <select id="a-env"></select>
+            </div>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="abac-context-graph.js"></script>
+</body>
+</html>

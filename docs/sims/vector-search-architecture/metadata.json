@@ -1,0 +1,75 @@
+{
+  "title": "Vector Search Architecture for Context Graphs",
+  "creator": "Dan McCreary",
+  "subject": "Context graph retrieval and vector search",
+  "description": "Apply the two-stage retrieval pattern (approximate candidate retrieval, then full-precision re-ranking) to a context graph query pipeline, and see how collection size and candidate count change the index choice, memory, and re-ranking work.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "vector-search-architecture",
+  "library": "vis-network",
+  "bloomLevel": "Apply (L3)",
+  "bloomVerb": "apply",
+  "completion_status": "implemented",
+  "chapter_number": 22,
+  "chapter_title": "Chapter 22: Security, Privacy, and Vector Search",
+  "chapter_dir": "22-security-vector-search",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Information Retrieval",
+    "topic": "Two-stage vector retrieval: approximate nearest neighbor search and full-precision re-ranking",
+    "learningObjectives": [
+      "Apply the two-stage retrieval pattern (ANN candidate retrieval + full-precision re-ranking) to a context graph query pipeline."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Knowledge graph embeddings and similarity (Chapter 5)",
+      "Hybrid retrieval and reranking (Chapter 14)",
+      "HNSW, product quantization, and approximate nearest neighbor search (earlier in Chapter 22)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 660
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Parameter exploration on a pipeline diagram with computed consequences",
+    "interactionPattern": "Two sliders (collection size, candidates fetched) drive the index recommendation and memory arithmetic; click nodes for detail",
+    "keyQuestions": [
+      "What does stage 1 give up to be fast, and how does stage 2 recover it?",
+      "How does collection size change the choice of ANN index?",
+      "Why are the full-precision vectors read for the candidates only?"
+    ],
+    "commonMisconceptions": [
+      "Approximate search means the final results are approximate.",
+      "A vector index replaces graph traversal instead of working alongside it.",
+      "Compression is only about disk space, not about what fits in RAM for search."
+    ],
+    "assessmentOpportunities": [
+      "For a given collection size, select the ANN algorithm family from the chapter table and state its recall and latency targets.",
+      "Calculate the memory needed for a collection as full-precision vectors and as product-quantized codes.",
+      "Explain why re-ranking with full-precision vectors is affordable in stage 2 when searching them directly in stage 1 is not."
+    ],
+    "notes": "All figures are taken from Chapter 22 (3,072-byte float32 embeddings, 96-byte product-quantized codes, the ANN algorithm table) or are arithmetic on the slider values. Gigabytes are binary (2^30 bytes), matching the chapter's 'approximately 29 GB' for ten million vectors. No latency or recall is simulated."
+  },
+  "chapter": "22-security-vector-search"
+}

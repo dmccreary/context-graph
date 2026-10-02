@@ -1,0 +1,73 @@
+{
+  "title": "Adoption Roadmap Timeline",
+  "creator": "Dan McCreary",
+  "subject": "Context graphs and enterprise AI strategy",
+  "description": "Walk a five-phase context graph adoption roadmap, from preparation through beachhead pilot, rollout, and adjacent expansion to a center of excellence, with a go/no-go gate between phases.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "adoption-roadmap-timeline",
+  "library": "vis-network",
+  "bloomLevel": "Apply (L3)",
+  "bloomVerb": "plan",
+  "completion_status": "implemented",
+  "chapter_number": 20,
+  "chapter_title": "Chapter 20: Organizational Adoption and Governance",
+  "chapter_dir": "20-organizational-adoption",
+  "educational": {
+    "gradeLevel": [
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Organizational Change Management",
+    "topic": "Phased adoption roadmap for context graph systems",
+    "learningObjectives": [
+      "Plan a phased adoption roadmap that sequences preparation, pilot, rollout, expansion, and center of excellence formation."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Pilot program design and success criteria definition (earlier in Chapter 20)",
+      "Beachhead workflow selection (Chapter 19)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": [
+      "vis-network (unpkg CDN, standalone UMD build)"
+    ],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Step-through timeline with planning prompts at each stage",
+    "interactionPattern": "Previous/Next walkthrough of phases and decision gates",
+    "keyQuestions": [
+      "Why must success criteria and baselines be set before the pilot begins?",
+      "Who should make the go/no-go decision at each phase transition, and why?",
+      "What changes when the project team becomes a center of excellence?"
+    ],
+    "commonMisconceptions": [
+      "An adoption roadmap is the same thing as a product feature roadmap.",
+      "A successful pilot automatically justifies organization-wide rollout.",
+      "Go/no-go decisions can be delegated entirely to the project team."
+    ],
+    "assessmentOpportunities": [
+      "Place a list of adoption activities into the correct phase of the roadmap.",
+      "Write a measurable go/no-go criterion for the end of the pilot phase and explain why it must be defined before the pilot starts.",
+      "Explain how an adoption roadmap differs from a product roadmap."
+    ]
+  },
+  "chapter": "20-organizational-adoption"
+}

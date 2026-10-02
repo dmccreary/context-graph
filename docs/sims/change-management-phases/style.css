@@ -1,0 +1,51 @@
+/* Change Management Phases
+   Layout: title, legend row, full-width vis-network canvas, step toolbar, detail panel. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: Arial, Helvetica, sans-serif; background: white; color: #212121; overflow: hidden; }
+
+.container { display: flex; flex-direction: column; width: 100%; height: 100vh; min-height: 480px; }
+
+.title { flex: 0 0 auto; text-align: center; font-size: 16px; font-weight: bold; color: #1a237e; padding: 8px 12px 2px; }
+
+.legend { flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; padding: 4px 10px 6px; font-size: 12px; color: #37474f; }
+.legend-item { display: flex; align-items: center; gap: 5px; }
+.swatch { width: 14px; height: 14px; border-radius: 3px; border: 2px solid; }
+.sw-phase   { background: #c5cae9; border-color: #3949ab; }
+.sw-outcome { background: #fff3c4; border-color: #c79a00; }
+.sw-goal    { background: #c8e6c9; border-color: #2e7d32; }
+.sw-note    { background: white; border: 2px dashed #90a4ae; }
+
+.net-wrap { position: relative; flex: 1 1 auto; min-height: 0; margin: 0 10px 8px; border: 1px solid #dfe3ee; border-radius: 6px; background: #fafbff; }
+#network { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+
+.toolbar { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; padding: 0 10px 8px; }
+.toolbar .step { font-size: 13px; font-weight: bold; color: #1a237e; }
+.toolbar .spacer { flex: 1 1 auto; }
+.btn { background: #3949ab; color: white; border: none; border-radius: 4px; padding: 8px 14px; font-size: 13px; font-weight: bold; cursor: pointer; }
+.btn:hover { background: #283593; }
+.btn:disabled { background: #b0b7d9; cursor: default; }
+.btn.secondary { background: #607d8b; }
+.btn.secondary:hover { background: #455a64; }
+
+.detail-panel { flex: 0 0 186px; margin: 0 10px 10px; overflow-y: auto; background: white; border: 1px solid #cfd8dc; border-radius: 6px; padding: 8px 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+.dt { font-weight: bold; color: #1a237e; font-size: 13px; margin-bottom: 5px; border-bottom: 1px solid #e0e0e0; padding-bottom: 4px; }
+.db { font-size: 13px; color: #37474f; line-height: 1.4; }
+.db strong { color: #1a237e; }
+.db p { margin-bottom: 4px; }
+.db .plan { color: #bf360c; font-weight: bold; }
+
+/* vis-network navigation buttons: one compact row along the bottom edge
+   so the pan/zoom controls never sit on top of the diagram. */
+.container .vis-network div.vis-navigation div.vis-button.vis-left  { left: 12px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-up    { left: 48px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-down  { left: 84px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-right { left: 120px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomIn      { right: 12px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomOut     { right: 48px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomExtends { right: 84px; bottom: 6px; }
+
+@media (max-width: 560px) {
+    .title { font-size: 14px; }
+    .toolbar { flex-wrap: wrap; }
+}

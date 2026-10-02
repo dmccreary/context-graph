@@ -1,0 +1,52 @@
+/* Three Startup Strategies Comparison
+   Layout: title, legend row, full-width vis-network canvas, control toolbar, detail panel. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: Arial, Helvetica, sans-serif; background: white; color: #212121; overflow: hidden; }
+
+.container { display: flex; flex-direction: column; width: 100%; height: 100vh; min-height: 480px; }
+
+.title { flex: 0 0 auto; text-align: center; font-size: 16px; font-weight: bold; color: #1a237e; padding: 8px 12px 2px; }
+
+.legend { flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; padding: 4px 10px 6px; font-size: 12px; color: #37474f; }
+.legend-item { display: flex; align-items: center; gap: 5px; }
+.swatch { width: 14px; height: 14px; border-radius: 3px; border: 2px solid; }
+.sw-strategy  { background: #c5cae9; border-color: #3949ab; }
+.sw-advantage { background: #c8e6c9; border-color: #2e7d32; }
+.sw-risk      { background: #ffcdd2; border-color: #c62828; }
+.sw-condition { background: #fff3c4; border-color: #c79a00; }
+
+.net-wrap { position: relative; flex: 1 1 auto; min-height: 0; margin: 0 10px 8px; border: 1px solid #dfe3ee; border-radius: 6px; background: #fafbff; }
+#network { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+
+.toolbar { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; padding: 0 10px 8px; }
+.toolbar label { font-size: 13px; font-weight: bold; color: #1a237e; }
+.toolbar select { font-size: 13px; padding: 6px; border: 1px solid #9fa8da; border-radius: 4px; background: white; color: #212121; }
+.toolbar .spacer { flex: 1 1 auto; }
+.btn { background: #3949ab; color: white; border: none; border-radius: 4px; padding: 8px 14px; font-size: 13px; font-weight: bold; cursor: pointer; }
+.btn:hover { background: #283593; }
+
+.detail-panel { flex: 0 0 172px; margin: 0 10px 10px; overflow-y: auto; background: white; border: 1px solid #cfd8dc; border-radius: 6px; padding: 8px 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+.dt { font-weight: bold; color: #1a237e; font-size: 13px; margin-bottom: 5px; border-bottom: 1px solid #e0e0e0; padding-bottom: 4px; }
+.db { font-size: 13px; color: #37474f; line-height: 1.4; }
+.db strong { color: #1a237e; }
+
+.cmp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.cmp div { border-left: 3px solid #3949ab; padding-left: 8px; }
+.cmp h4 { font-size: 13px; color: #1a237e; margin-bottom: 2px; }
+
+/* vis-network navigation buttons: one compact row along the bottom edge
+   so the pan/zoom controls never sit on top of the diagram. */
+.container .vis-network div.vis-navigation div.vis-button.vis-left  { left: 12px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-up    { left: 48px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-down  { left: 84px;  bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-right { left: 120px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomIn      { right: 12px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomOut     { right: 48px; bottom: 6px; }
+.container .vis-network div.vis-navigation div.vis-button.vis-zoomExtends { right: 84px; bottom: 6px; }
+
+@media (max-width: 560px) {
+    .title { font-size: 14px; }
+    .toolbar { flex-wrap: wrap; }
+    .cmp { gap: 6px; }
+}

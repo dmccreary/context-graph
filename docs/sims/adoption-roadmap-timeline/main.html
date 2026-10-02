@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Adoption Roadmap Timeline</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/vis-network/styles/vis-network.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="title">Adoption Roadmap — Five Phases with Go/No-Go Gates</div>
+        <div class="legend">
+            <div class="legend-item"><span class="swatch sw-note"></span>Key activities</div>
+            <div class="legend-item"><span class="swatch sw-phase"></span>Phase</div>
+            <div class="legend-item"><span class="swatch sw-gate"></span>Go/no-go gate</div>
+            <div class="legend-item"><span class="swatch sw-goal"></span>End state</div>
+        </div>
+        <div class="net-wrap"><div id="network"></div></div>
+        <div class="toolbar">
+            <button class="btn" id="prev-btn">Previous</button>
+            <button class="btn" id="next-btn">Next</button>
+            <span class="step" id="step-label"></span>
+            <span class="spacer"></span>
+            <button class="btn secondary" id="reset-btn">Reset View</button>
+        </div>
+        <div class="detail-panel" id="dp">
+            <div class="dt" id="dt"></div>
+            <div class="db" id="db"></div>
+        </div>
+    </main>
+    <script src="adoption-roadmap-timeline.js"></script>
+</body>
+</html>
