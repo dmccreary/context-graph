@@ -48,7 +48,8 @@ correctly and that all seven admonition variants render as expected.
 
 The section below outlines each image with a dashed border to verify sizing,
 padding, and transparent background. If images appear too small, run the
-padding trimmer (see [image-prompts.md](../../img/mascot/image-prompts.md)).
+padding trimmer (see `image-prompts.md`, a build-excluded scratch file in
+`docs/img/mascot/`).
 
 <style>
 .mascot-debug img { outline: 2px dashed #f57c00; background: #e8eaf6; }

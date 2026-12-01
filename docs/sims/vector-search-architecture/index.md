@@ -1,9 +1,9 @@
 ---
 title: Vector Search Architecture for Context Graphs
 description: Apply the two-stage retrieval pattern (approximate candidate retrieval, then full-precision re-ranking) to a context graph query pipeline, and see how collection size and candidate count change the index choice, memory, and re-ranking work.
-image: /sims/vector-search-architecture/vector-search-architecture.png
-og:image: /sims/vector-search-architecture/vector-search-architecture.png
-twitter:image: /sims/vector-search-architecture/vector-search-architecture.png
+image: sims/vector-search-architecture/vector-search-architecture.png
+og:image: sims/vector-search-architecture/vector-search-architecture.png
+twitter:image: sims/vector-search-architecture/vector-search-architecture.png
 social:
    cards: false
 status: implemented

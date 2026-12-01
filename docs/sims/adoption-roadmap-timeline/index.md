@@ -1,9 +1,9 @@
 ---
 title: Adoption Roadmap Timeline
 description: Walk a five-phase context graph adoption roadmap, from preparation through beachhead pilot, rollout, and adjacent expansion to a center of excellence, with a go/no-go gate between phases.
-image: /sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
-og:image: /sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
-twitter:image: /sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
+image: sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
+og:image: sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
+twitter:image: sims/adoption-roadmap-timeline/adoption-roadmap-timeline.png
 social:
    cards: false
 status: implemented

@@ -1,9 +1,9 @@
 ---
 title: Organizational Memory Architecture
 description: Compare how an organization holds its knowledge before and after a context graph, then remove an expert from both worlds and analyze what each side loses.
-image: /sims/organizational-memory-architecture/organizational-memory-architecture.png
-og:image: /sims/organizational-memory-architecture/organizational-memory-architecture.png
-twitter:image: /sims/organizational-memory-architecture/organizational-memory-architecture.png
+image: sims/organizational-memory-architecture/organizational-memory-architecture.png
+og:image: sims/organizational-memory-architecture/organizational-memory-architecture.png
+twitter:image: sims/organizational-memory-architecture/organizational-memory-architecture.png
 social:
    cards: false
 status: implemented

@@ -1,9 +1,9 @@
 ---
 title: Data Mesh for Context Graphs
 description: Analyze who owns what in a data mesh for context graphs (domain teams, the central platform team, and federated governance), then break one data contract and see who detects it, who fixes it, and what keeps flowing.
-image: /sims/data-mesh-context-graph/data-mesh-context-graph.png
-og:image: /sims/data-mesh-context-graph/data-mesh-context-graph.png
-twitter:image: /sims/data-mesh-context-graph/data-mesh-context-graph.png
+image: sims/data-mesh-context-graph/data-mesh-context-graph.png
+og:image: sims/data-mesh-context-graph/data-mesh-context-graph.png
+twitter:image: sims/data-mesh-context-graph/data-mesh-context-graph.png
 social:
    cards: false
 status: implemented

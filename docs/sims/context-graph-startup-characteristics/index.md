@@ -1,9 +1,9 @@
 ---
 title: Context Graph Startup Characteristics
 description: Explore, then rebuild from memory, the network of reinforcing links among the five defining characteristics of a context graph startup and the defensible market position they produce.
-image: /sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
-og:image: /sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
-twitter:image: /sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
+image: sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
+og:image: sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
+twitter:image: sims/context-graph-startup-characteristics/context-graph-startup-characteristics.png
 social:
    cards: false
 status: implemented

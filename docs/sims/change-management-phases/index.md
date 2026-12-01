@@ -1,9 +1,9 @@
 ---
 title: Change Management Phases
 description: Step through four change management phases for a context graph rollout (explain why, demonstrate, early adopters, broadcast) and plan each phase for a workflow of your own.
-image: /sims/change-management-phases/change-management-phases.png
-og:image: /sims/change-management-phases/change-management-phases.png
-twitter:image: /sims/change-management-phases/change-management-phases.png
+image: sims/change-management-phases/change-management-phases.png
+og:image: sims/change-management-phases/change-management-phases.png
+twitter:image: sims/change-management-phases/change-management-phases.png
 social:
    cards: false
 status: implemented

@@ -1,9 +1,9 @@
 ---
 title: Three Startup Strategies Comparison
 description: Compare Full System Replacement, Module Replacement, and New System Creation on sales cycle, risk, defensibility, and the market condition each one fits.
-image: /sims/startup-strategy-comparison/startup-strategy-comparison.png
-og:image: /sims/startup-strategy-comparison/startup-strategy-comparison.png
-twitter:image: /sims/startup-strategy-comparison/startup-strategy-comparison.png
+image: sims/startup-strategy-comparison/startup-strategy-comparison.png
+og:image: sims/startup-strategy-comparison/startup-strategy-comparison.png
+twitter:image: sims/startup-strategy-comparison/startup-strategy-comparison.png
 social:
    cards: false
 status: implemented

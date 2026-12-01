@@ -1,9 +1,9 @@
 ---
 title: Change Data Feed Pipeline
 description: Construct a change data feed pipeline by placing seven components between a source system and the context graph database, then trace a valid write and an event that fails validation.
-image: /sims/change-data-feed-pipeline/change-data-feed-pipeline.png
-og:image: /sims/change-data-feed-pipeline/change-data-feed-pipeline.png
-twitter:image: /sims/change-data-feed-pipeline/change-data-feed-pipeline.png
+image: sims/change-data-feed-pipeline/change-data-feed-pipeline.png
+og:image: sims/change-data-feed-pipeline/change-data-feed-pipeline.png
+twitter:image: sims/change-data-feed-pipeline/change-data-feed-pipeline.png
 social:
    cards: false
 status: implemented

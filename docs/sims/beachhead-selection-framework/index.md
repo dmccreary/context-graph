@@ -1,9 +1,9 @@
 ---
 title: Beachhead Selection Framework
 description: Score a candidate workflow from 1 to 3 on the exception-heavy, high-headcount, and glue-function signals and see whether it is a strong beachhead, a viable one, or a place to stop looking.
-image: /sims/beachhead-selection-framework/beachhead-selection-framework.png
-og:image: /sims/beachhead-selection-framework/beachhead-selection-framework.png
-twitter:image: /sims/beachhead-selection-framework/beachhead-selection-framework.png
+image: sims/beachhead-selection-framework/beachhead-selection-framework.png
+og:image: sims/beachhead-selection-framework/beachhead-selection-framework.png
+twitter:image: sims/beachhead-selection-framework/beachhead-selection-framework.png
 social:
    cards: false
 status: implemented

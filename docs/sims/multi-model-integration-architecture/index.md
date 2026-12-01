@@ -1,9 +1,9 @@
 ---
 title: Multi-Model Integration Architecture
 description: Differentiate the jobs of the graph database, document store, time-series database, and vector index in a context graph stack, then route eight questions to the store that should answer each one.
-image: /sims/multi-model-integration-architecture/multi-model-integration-architecture.png
-og:image: /sims/multi-model-integration-architecture/multi-model-integration-architecture.png
-twitter:image: /sims/multi-model-integration-architecture/multi-model-integration-architecture.png
+image: sims/multi-model-integration-architecture/multi-model-integration-architecture.png
+og:image: sims/multi-model-integration-architecture/multi-model-integration-architecture.png
+twitter:image: sims/multi-model-integration-architecture/multi-model-integration-architecture.png
 social:
    cards: false
 status: implemented

@@ -100,11 +100,11 @@ Output is written to `site/` (gitignored).
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+This site is built with [Zensical](https://zensical.org) (a Rust-based
+successor to MkDocs from the Material team) and deployed automatically by
+the `Documentation` GitHub Actions workflow
+(`.github/workflows/docs.yml`) on every push to `main`. There is no manual
+deploy step — `mkdocs gh-deploy` is no longer used.
 
 ### Reading the Book
 

@@ -1,9 +1,9 @@
 ---
 title: Go-To-Market Motion Architecture
 description: Step through the three go-to-market motions for a context graph startup (proof-first sales, champion-driven expansion, integration partnership) and plan each one for your own market entry.
-image: /sims/gtm-motion-architecture/gtm-motion-architecture.png
-og:image: /sims/gtm-motion-architecture/gtm-motion-architecture.png
-twitter:image: /sims/gtm-motion-architecture/gtm-motion-architecture.png
+image: sims/gtm-motion-architecture/gtm-motion-architecture.png
+og:image: sims/gtm-motion-architecture/gtm-motion-architecture.png
+twitter:image: sims/gtm-motion-architecture/gtm-motion-architecture.png
 social:
    cards: false
 status: implemented

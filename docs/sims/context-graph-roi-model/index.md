@@ -1,9 +1,9 @@
 ---
 title: Context Graph ROI Model
 description: Build an ROI model for a context graph investment from three cost dimensions and four benefit dimensions using your own numbers, then test it against a conservative estimate and a double-counting error.
-image: /sims/context-graph-roi-model/context-graph-roi-model.png
-og:image: /sims/context-graph-roi-model/context-graph-roi-model.png
-twitter:image: /sims/context-graph-roi-model/context-graph-roi-model.png
+image: sims/context-graph-roi-model/context-graph-roi-model.png
+og:image: sims/context-graph-roi-model/context-graph-roi-model.png
+twitter:image: sims/context-graph-roi-model/context-graph-roi-model.png
 social:
    cards: false
 status: implemented

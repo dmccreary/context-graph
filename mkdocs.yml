@@ -206,6 +206,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
@@ -247,11 +249,10 @@ plugins:
       skip_classes:
         - mascot-admonition-img   # keep mascot poses out of the lightbox gallery
 
-# Hooks — runs local Python before/after page processing
-# social_override.py lets per-page `image:` frontmatter override the auto-
-# generated social card URL for og:image and twitter:image meta tags.
+# Hooks — MkDocs-only guard: warns on `mkdocs serve` (this book is built and
+# deployed with Zensical, which never loads `hooks:` entries at all).
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Markdown extensions
 markdown_extensions:
@@ -292,17 +293,11 @@ extra_javascript:
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   **/TODO.md
   img/mascot/character-sheet.md
   learning-graph/index-template.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:

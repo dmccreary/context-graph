@@ -1,9 +1,9 @@
 ---
 title: Attribute-Based Access Control in Context Graphs
 description: Change the subject, resource, action, and environment attributes of a graph query one at a time and analyze which checks turn the decision into PERMIT, REDACT, or DENY.
-image: /sims/abac-context-graph/abac-context-graph.png
-og:image: /sims/abac-context-graph/abac-context-graph.png
-twitter:image: /sims/abac-context-graph/abac-context-graph.png
+image: sims/abac-context-graph/abac-context-graph.png
+og:image: sims/abac-context-graph/abac-context-graph.png
+twitter:image: sims/abac-context-graph/abac-context-graph.png
 social:
    cards: false
 status: implemented
