@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/context-graph/)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Uses Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -39,8 +40,9 @@ and quality of content returned from an LLM**. Every modeling decision,
 retrieval pattern, and architectural choice is evaluated against that pair
 of constraints.
 
-This is a **Level 2+ intelligent textbook** in the MkDocs Material format,
-with a 496-concept learning graph, interactive MicroSims, precise
+This is a **Level 2+ intelligent textbook** in the MkDocs Material format
+(it also builds with Zensical, the Rust-based successor to MkDocs from the
+same team), with a 496-concept learning graph, interactive MicroSims, precise
 queryable graph schemas, and a pedagogical mascot — Nexus the Spider — to
 guide readers through the material.
 
@@ -76,7 +78,8 @@ recommended:
 ```bash
 conda create -n mkdocs python=3.11
 conda activate mkdocs
-pip install mkdocs mkdocs-material "mkdocs-material[imaging]" mkdocs-glightbox
+pip install mkdocs mkdocs-material "mkdocs-material[imaging]" mkdocs-glightbox   # the established builder
+pip install zensical                                                            # the new one
 ```
 
 ### Serve Locally
@@ -85,6 +88,7 @@ Run the site with live reload while you edit:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to:
@@ -94,6 +98,7 @@ Open your browser to:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Output is written to `site/` (gitignored).
@@ -216,6 +221,9 @@ This project stands on the shoulders of many open-source communities:
   optimized for project documentation.
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** —
   The responsive, accessible theme that powers the textbook.
+- **[Zensical](https://zensical.org)** — the Rust-based successor to
+  MkDocs, built by the Material for MkDocs team, which this project also
+  builds with.
 - **[vis-network](https://visjs.github.io/vis-network/docs/network/)** —
   Network visualization library used for the interactive learning graph.
 - **[p5.js](https://p5js.org/)** — Creative coding library used for
